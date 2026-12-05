@@ -2,8 +2,10 @@
 
 Равиль Ахтямов. Digital Economy Lab. 05.12.2026.
 
-Полный текст и спецификации: https://digitaleconomylab.ru/wp-2026-12
-Серия: https://digitaleconomylab.ru/del-macro
+| Язык / Language | Статья и спецификации / Paper and specifications | Серия / Series |
+| --- | --- | --- |
+| Русский | [Читать на сайте](https://digitaleconomylab.ru/wp-2026-12?lang=ru) · [Скачать PDF](https://zenodo.org/records/24856881/files/WP-2026-12-RU.pdf?download=1) | [DEL Macro](https://digitaleconomylab.ru/del-macro?lang=ru) |
+| English | [Read the paper](https://digitaleconomylab.ru/wp-2026-12?lang=en) · [Download PDF](https://zenodo.org/records/24856881/files/WP-2026-12-EN.pdf?download=1) | [DEL Macro](https://digitaleconomylab.ru/del-macro?lang=en) |
 
 Python 3.12. Распакуйте архив, выполните python -m pip install -r requirements.txt, затем python run.py и python oil_fx.py. Базовый запуск работает на вложенном срезе без сети. Данные моделей и расчётные выходы в data/ и results/. Квартальное окно с 2014Q1 по 2026Q3; последний наблюдаемый ВВП 2026Q2. Рыночная проверка использует доступный ИПЦ по октябрь 2026. Параметры и все оговорки — в разделе спецификаций WP.
 
@@ -32,6 +34,6 @@ python oil_fx.py
 
 ## Цитирование
 
-Ахтямов Р. (2026). Одинаково ли ставка разгоняет и замедляет инфляцию? Асимметрия денежно-кредитной политики в России. Digital Economy Lab, WP-2026-12, версия 1.0.0.
+Ахтямов Р. (2026). Одинаково ли ставка разгоняет и замедляет инфляцию? Асимметрия денежно-кредитной политики в России. Digital Economy Lab, WP-2026-12, версия 1.1.0.
 
-[DOI выпуска](https://doi.org/10.5281/zenodo.24856398) · [Репозиторий](https://github.com/rav11l/del-macro) · [PDF статьи](https://zenodo.org/records/24856398/files/WP-2026-12.pdf?download=1)
+[DOI двуязычного выпуска / Bilingual edition](https://doi.org/10.5281/zenodo.24856881) · [Данные и код / Data and code](https://zenodo.org/records/24856881/files/WP-2026-12-data-code.zip?download=1) · [Первый выпуск / First edition](https://doi.org/10.5281/zenodo.24856398)
