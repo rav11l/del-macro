@@ -4,8 +4,8 @@
 
 | Язык / Language | Статья и спецификации / Paper and specifications | Серия / Series |
 | --- | --- | --- |
-| Русский | [Читать на сайте](https://digitaleconomylab.ru/wp-2026-12?lang=ru) · [Скачать PDF](https://zenodo.org/records/24856881/files/WP-2026-12-RU.pdf?download=1) | [DEL Macro](https://digitaleconomylab.ru/del-macro?lang=ru) |
-| English | [Read the paper](https://digitaleconomylab.ru/wp-2026-12?lang=en) · [Download PDF](https://zenodo.org/records/24856881/files/WP-2026-12-EN.pdf?download=1) | [DEL Macro](https://digitaleconomylab.ru/del-macro?lang=en) |
+| Русский | [Читать на сайте](https://digitaleconomylab.ru/wp-2026-12?lang=ru) · [Скачать PDF](https://zenodo.org/records/24859258/files/WP-2026-12-RU.pdf?download=1) | [DEL Macro](https://digitaleconomylab.ru/del-macro?lang=ru) |
+| English | [Read the paper](https://digitaleconomylab.ru/wp-2026-12?lang=en) · [Download PDF](https://zenodo.org/records/24859258/files/WP-2026-12-EN.pdf?download=1) | [DEL Macro](https://digitaleconomylab.ru/del-macro?lang=en) |
 
 Python 3.12. Распакуйте архив, выполните python -m pip install -r requirements.txt, затем python run.py и python oil_fx.py. Базовый запуск работает на вложенном срезе без сети. Данные моделей и расчётные выходы в data/ и results/. Квартальное окно с 2014Q1 по 2026Q3; последний наблюдаемый ВВП 2026Q2. Рыночная проверка использует доступный ИПЦ по октябрь 2026. Параметры и все оговорки — в разделе спецификаций WP.
 
@@ -28,12 +28,19 @@ Brent, источник EIA, ряд MCOILBRENTEU — https://fred.stlouisfed.org
 python -m pip install -r requirements.txt
 python run.py
 python oil_fx.py
+python forecast_sensitivity.py
 ```
 
 Результаты сохраняются в `results/`. Базовая дата прогноза — 2026Q3. Столбцы с годовыми темпами квартальной инфляции и показателями год к году описаны в статье. Оценки ARIMA и VAR подбираются на исторических данных. Параметры DSGE и КПМ калиброваны. Для Dynare приложен файл `del_nk.mod`.
 
+## Редакция 1.2.0 · Edition 1.2.0
+
+В годовом тесте поочерёдно исключена каждая из 20 дат прогноза. Асимметричная КПМ имеет минимальную RMSE в 17 случаях, DSGE — при исключении любого из первых трёх кварталов 2021 года. Таблица с ошибками всех шести спецификаций — [forecast_sensitivity_h4.csv](results/forecast_sensitivity_h4.csv). Обе языковые версии обсуждают диагностические ожидания у Колесник, Магжанова и Картаева (2026), нелинейную кривую Филлипса и роль шкалы измерения.
+
+The leave-one-origin-out check reproduces the one-year RMSE rankings. Both texts distinguish the expectations mechanism in [Kolesnik, Magzhanov and Kartaev (2026)](https://doi.org/10.32609/0042-8736-2026-1-66-79) from calibrated Phillips curve curvature. [All editions on Zenodo](https://doi.org/10.5281/zenodo.24856397).
+
 ## Цитирование
 
-Ахтямов Р. (2026). Одинаково ли ставка разгоняет и замедляет инфляцию? Асимметрия денежно-кредитной политики в России. Digital Economy Lab, WP-2026-12, версия 1.1.0.
+Ахтямов Р. (2026). Одинаково ли ставка разгоняет и замедляет инфляцию? Асимметрия денежно-кредитной политики в России. Digital Economy Lab, WP-2026-12, версия 1.2.0.
 
-[DOI двуязычного выпуска / Bilingual edition](https://doi.org/10.5281/zenodo.24856881) · [Данные и код / Data and code](https://zenodo.org/records/24856881/files/WP-2026-12-data-code.zip?download=1) · [Первый выпуск / First edition](https://doi.org/10.5281/zenodo.24856398)
+[DOI двуязычного выпуска / Bilingual edition](https://doi.org/10.5281/zenodo.24859258) · [Данные и код / Data and code](https://zenodo.org/records/24859258/files/WP-2026-12-data-code.zip?download=1) · [Первый выпуск / First edition](https://doi.org/10.5281/zenodo.24856398)

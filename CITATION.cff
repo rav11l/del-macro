@@ -6,8 +6,8 @@ authors:
   - family-names: Akhtyamov
     given-names: Ravil
     orcid: "https://orcid.org/0000-0002-0783-8573"
-version: 1.0.0
+version: 1.2.0
 date-released: 2026-12-05
-doi: 10.5281/zenodo.24856398
+doi: 10.5281/zenodo.24859258
 repository-code: "https://github.com/rav11l/del-macro"
 url: "https://digitaleconomylab.ru/del-macro"
