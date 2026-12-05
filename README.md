@@ -1,2 +1,37 @@
-# del-macro
-DEL Macro · Reproducible macroeconomic models for Russia. WP-2026-12 on monetary policy asymmetry, historical forecast accuracy and government bond yields.
+# WP-2026-12. Одинаково ли ставка разгоняет и замедляет инфляцию?
+
+Равиль Ахтямов. Digital Economy Lab. 05.12.2026.
+
+Полный текст и спецификации: https://digitaleconomylab.ru/wp-2026-12
+Серия: https://digitaleconomylab.ru/del-macro
+
+Python 3.12. Распакуйте архив, выполните python -m pip install -r requirements.txt, затем python run.py и python oil_fx.py. Базовый запуск работает на вложенном срезе без сети. Данные моделей и расчётные выходы в data/ и results/. Квартальное окно с 2014Q1 по 2026Q3; последний наблюдаемый ВВП 2026Q2. Рыночная проверка использует доступный ИПЦ по октябрь 2026. Параметры и все оговорки — в разделе спецификаций WP.
+
+Источники рядов и методические материалы:
+Инфляция и ключевая ставка — https://www.cbr.ru/hd_base/infl/
+Месячный ИПЦ Росстата, зафиксированная таблица Roschart — https://roschart.ru/en/dataset/ipc-mes-10-2026-indeksy-potrebitelskih-cen-na-tovary-i-uslug
+Реальный ВВП с сезонной корректировкой, таблица Roschart по данным Росстата — https://roschart.ru/dataset/vvp-kvartal-s-1995-2026-valovoy-vnutrenniy-produkt
+Бескупонная кривая Банка России — https://www.cbr.ru/hd_base/zcyc_params/
+Открытый проект DEL по данным СберИндекса и событиям ДКП — https://github.com/rav11l/sberindex-regions
+Официальный курс рубля — https://www.cbr.ru/currency_base/dynamics/
+Brent, источник EIA, ряд MCOILBRENTEU — https://fred.stlouisfed.org/data/MCOILBRENTEU
+Курс Тимура Магжанова по DSGE, МГУ — https://www.econ.msu.ru/students/mag/curricula/eco/andan/news/News.20260202183811_1561/
+Учебные модели Магжанова для MATLAB и Dynare — https://github.com/magzhanov/Finance-4-main/tree/95194a05a5d8de998d34be56fe6033eee41134fd/DSGE
+
+## Воспроизведение
+
+Из корня репозитория выполните в Python 3.12:
+
+```sh
+python -m pip install -r requirements.txt
+python run.py
+python oil_fx.py
+```
+
+Результаты сохраняются в `results/`. Базовая дата прогноза — 2026Q3. Столбцы с годовыми темпами квартальной инфляции и показателями год к году описаны в статье. Оценки ARIMA и VAR подбираются на исторических данных. Параметры DSGE и КПМ калиброваны. Для Dynare приложен файл `del_nk.mod`.
+
+## Цитирование
+
+Ахтямов Р. (2026). Одинаково ли ставка разгоняет и замедляет инфляцию? Асимметрия денежно-кредитной политики в России. Digital Economy Lab, WP-2026-12, версия 1.0.0.
+
+[DOI выпуска](https://doi.org/10.5281/zenodo.24856398) · [Репозиторий](https://github.com/rav11l/del-macro) · [PDF статьи](https://zenodo.org/records/24856398/files/WP-2026-12.pdf?download=1)

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the working paper and archived replication package."
+title: "DEL Macro: Одинаково ли ставка разгоняет и замедляет инфляцию?"
+type: software
+authors:
+  - family-names: Akhtyamov
+    given-names: Ravil
+    orcid: "https://orcid.org/0000-0002-0783-8573"
+version: 1.0.0
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24856398
+repository-code: "https://github.com/rav11l/del-macro"
+url: "https://digitaleconomylab.ru/del-macro"
