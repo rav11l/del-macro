@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this supplementary release and its parent working paper."
+title: "DEL Macro: Supplements to WP-2026-12"
+type: software
+authors:
+  - family-names: Akhtyamov
+    given-names: Ravil
+    orcid: "https://orcid.org/0000-0002-0783-8573"
+    affiliation: "Digital Economy Lab"
+version: 1.0.0
+date-released: 2026-12-09
+repository-code: "https://github.com/rav11l/del-macro/tree/main/supplements/wp-2026-12/2026-12-09"
+url: "https://digitaleconomylab.ru/del-macro?lang=ru#wp12-expanded-calendar"
+license: CC-BY-4.0
+references:
+  - type: report
+    title: "Do rate cuts raise inflation as much as rate hikes lower it?"
+    authors:
+      - family-names: Akhtyamov
+        given-names: Ravil
+    year: 2026
+    doi: 10.5281/zenodo.24859258

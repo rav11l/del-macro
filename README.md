@@ -44,3 +44,7 @@ The leave-one-origin-out check reproduces the one-year RMSE rankings. Both texts
 Ахтямов Р. (2026). Одинаково ли ставка разгоняет и замедляет инфляцию? Асимметрия денежно-кредитной политики в России. Digital Economy Lab, WP-2026-12, версия 1.2.0.
 
 [DOI двуязычного выпуска / Bilingual edition](https://doi.org/10.5281/zenodo.24859258) · [Данные и код / Data and code](https://zenodo.org/records/24859258/files/WP-2026-12-data-code.zip?download=1) · [Первый выпуск / First edition](https://doi.org/10.5281/zenodo.24856398)
+
+## Дополнения · Supplements · 09.12.2026
+
+[Данные, код и записка / Data, code and research note](supplements/wp-2026-12/2026-12-09/): календарь из 50 решений, четыре версии КПМ и диагностика прогнозов / 50-decision calendar, four QPM variants and forecast diagnosis.
