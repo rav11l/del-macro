@@ -48,3 +48,7 @@ The leave-one-origin-out check reproduces the one-year RMSE rankings. Both texts
 ## Дополнения · Supplements · 09.12.2026
 
 [Данные, код и записка / Data, code and research note](supplements/wp-2026-12/2026-12-09/): календарь из 50 решений, четыре версии КПМ и диагностика прогнозов / 50-decision calendar, four QPM variants and forecast diagnosis.
+
+## Дополнение · Supplement · 10.12.2026
+
+[Прогноз на пять кварталов и проверка по кривой ОФЗ / Five-quarter forecasts and OFZ yield-curve robustness](supplements/wp-2026-12/2026-12-10/). Код, 11 таблиц, график и методика / Code, 11 tables, figure, and methods. [DEL Macro](https://digitaleconomylab.ru/del-macro?lang=ru#wp12-five-quarter-check) · [Zenodo](https://doi.org/10.5281/zenodo.25051409).
